@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Mom's Love — Handcrafted Artisanal Granola</title>
+  <meta name="description" content="Made with love. Our baked granola is packed with superfoods and protein. Handcrafted in small batches for freshness and quality." />
+  <link rel="icon" href="images/logo.jpg" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- Preloader -->
+<div class="preloader" id="preloader">
+  <img src="images/logo.jpg" alt="My Mom's Love" class="preloader-logo" />
+</div>
+
+<!-- Navbar -->
+<nav class="navbar at-top" id="navbar">
+  <a href="#" class="nav-logo">
+    <img src="images/logo.jpg" alt="My Mom's Love Logo" />
+    <span>My Mom's Love</span>
+  </a>
+  <div class="nav-links" id="navLinks">
+    <a href="#about">Our Story</a>
+    <a href="#products">Products</a>
+    <a href="#why">Why Us</a>
+    <a href="#ingredients">Ingredients</a>
+    <a href="#testimonials">Reviews</a>
+    <a href="#cta" class="nav-cta">Shop Now</a>
+  </div>
+  <button class="hamburger" id="hamburger" aria-label="Open menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- Mobile Nav -->
+<div class="mobile-nav" id="mobileNav">
+  <a href="#about" onclick="closeMobile()">Our Story</a>
+  <a href="#products" onclick="closeMobile()">Products</a>
+  <a href="#why" onclick="closeMobile()">Why Us</a>
+  <a href="#ingredients" onclick="closeMobile()">Ingredients</a>
+  <a href="#testimonials" onclick="closeMobile()">Reviews</a>
+  <a href="#cta" onclick="closeMobile()">Shop Now</a>
+</div>
+
+<!-- Hero -->
+<section class="hero" id="hero">
+  <div class="hero-bg-pattern"></div>
+  <div class="hero-content">
+    <div class="hero-text">
+      <div class="hero-badge">🌿 Handcrafted with Love</div>
+      <h1 class="hero-title">Rich, Decadent<br /><em>Goodness</em> in Every Bite</h1>
+      <p class="hero-subtitle">Our baked granola is packed with superfoods and protein — crafted in small batches to ensure freshness and attention to detail. The perfect snack, made with a mother's love.</p>
+      <div class="hero-actions">
+        <a href="#products" class="btn-primary">Explore Products</a>
+        <a href="#about" class="btn-secondary">Our Story</a>
+      </div>
+    </div>
+    <div class="hero-image-wrap">
+      <img src="images/hero.png" alt="Artisanal Granola by My Mom's Love" />
+      <div class="hero-float-card card-1">
+        <div class="float-icon honey-bg">🍯</div>
+        <div class="float-card-text">
+          <span>100% Natural</span>
+          <strong>No Preservatives</strong>
+        </div>
+      </div>
+      <div class="hero-float-card card-2">
+        <div class="float-icon green-bg">🌱</div>
+        <div class="float-card-text">
+          <span>Small Batch</span>
+          <strong>Freshly Baked</strong>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Marquee -->
+<div class="marquee-strip">
+  <div class="marquee-track" id="marqueeTrack">
+    <span>Delicious</span><span>Healthy</span><span>Crunchy</span>
+    <span>Protein Packed</span><span>No Preservatives</span><span>Small Batch</span>
+    <span>Superfood</span><span>Made with Love</span>
+    <span>Delicious</span><span>Healthy</span><span>Crunchy</span>
+    <span>Protein Packed</span><span>No Preservatives</span><span>Small Batch</span>
+    <span>Superfood</span><span>Made with Love</span>
+  </div>
+</div>
+
+<!-- About -->
+<section class="about-section" id="about">
+  <div class="section about-grid">
+    <div class="about-image reveal">
+      <img src="images/lifestyle.png" alt="Granola being enjoyed" />
+      <div class="about-image-accent"></div>
+    </div>
+    <div class="about-text">
+      <p class="section-label reveal">Our Story</p>
+      <h2 class="section-title reveal reveal-delay-1">Baked with a Mother's<br />Love & Care</h2>
+      <p class="section-subtitle reveal reveal-delay-2">What started as a simple kitchen experiment to create healthy snacks for the family has blossomed into a labour of love. Every bag of My Mom's Love granola carries the warmth of home — wholesome ingredients, no shortcuts, just honest, delicious goodness.</p>
+      <p class="section-subtitle reveal reveal-delay-2" style="margin-top: 16px;">We believe that the best kind of snack is the one that's always available and made with love. That's why we craft each batch with care, ensuring every bite is packed with nutrition and flavour.</p>
+      <div class="about-stats reveal reveal-delay-3">
+        <div class="stat-item">
+          <h3>250+</h3>
+          <p>Happy Customers</p>
+        </div>
+        <div class="stat-item">
+          <h3>1K+</h3>
+          <p>Followers & Growing</p>
+        </div>
+        <div class="stat-item">
+          <h3>100%</h3>
+          <p>Natural Ingredients</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Products -->
+<section class="products-section" id="products">
+  <div class="section">
+    <div class="products-header">
+      <p class="section-label reveal">Our Products</p>
+      <h2 class="section-title reveal reveal-delay-1">Crafted for Every Craving</h2>
+      <p class="section-subtitle reveal reveal-delay-2">Each flavour is a journey — from the first crunch to the last crumb. All products are crafted in small batches to ensure freshness.</p>
+    </div>
+    <div class="products-grid">
+      <div class="product-card reveal">
+        <div class="product-card-image">
+          <img src="images/products.png" alt="Original Granola" />
+          <span class="product-badge">Bestseller</span>
+        </div>
+        <div class="product-card-body">
+          <h3>Original Granola</h3>
+          <p class="product-desc">Our signature blend of rolled oats, honey, almonds, and a touch of cinnamon. Perfectly crunchy and endlessly versatile.</p>
+          <div class="product-meta">
+            <span class="product-price">₹399</span>
+            <button class="product-add" aria-label="Add to cart">+</button>
+          </div>
+        </div>
+      </div>
+      <div class="product-card reveal reveal-delay-1">
+        <div class="product-card-image">
+          <img src="images/products.png" alt="Cacao Granola" />
+          <span class="product-badge">New</span>
+        </div>
+        <div class="product-card-body">
+          <h3>Cacao Granola</h3>
+          <p class="product-desc">Rich, decadent cacao blended with oats, dark chocolate chips, and roasted hazelnuts. Sugar-free indulgence.</p>
+          <div class="product-meta">
+            <span class="product-price">₹449</span>
+            <button class="product-add" aria-label="Add to cart">+</button>
+          </div>
+        </div>
+      </div>
+      <div class="product-card reveal reveal-delay-2">
+        <div class="product-card-image">
+          <img src="images/products.png" alt="Cranberry Crunch" />
+        </div>
+        <div class="product-card-body">
+          <h3>Cranberry Crunch</h3>
+          <p class="product-desc">Tangy dried cranberries meet golden oats, pepitas, and a drizzle of maple. A bright, fruity favourite.</p>
+          <div class="product-meta">
+            <span class="product-price">₹429</span>
+            <button class="product-add" aria-label="Add to cart">+</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Why Section -->
+<section class="why-section" id="why">
+  <div class="why-inner">
+    <div style="text-align:center; margin-bottom: 60px;">
+      <p class="section-label reveal">Why My Mom's Love?</p>
+      <h2 class="section-title reveal reveal-delay-1" style="color:var(--cream)">Health. Taste. Fitness. Nutrition.</h2>
+      <p class="section-subtitle reveal reveal-delay-2" style="margin: 0 auto; color:rgba(245,237,227,0.65);">We don't just make granola — we make a promise. Every ingredient is chosen with purpose, every batch baked with intention.</p>
+    </div>
+    <div class="why-grid">
+      <div class="why-card reveal">
+        <div class="why-icon">🏥</div>
+        <h3>Health First</h3>
+        <p>Packed with superfoods, high in fibre, and free from artificial preservatives. Your body will thank you.</p>
+      </div>
+      <div class="why-card reveal reveal-delay-1">
+        <div class="why-icon">👅</div>
+        <h3>Uncompromised Taste</h3>
+        <p>We prove that healthy can be delicious. Rich flavours, satisfying crunch — no boring health food here.</p>
+      </div>
+      <div class="why-card reveal reveal-delay-2">
+        <div class="why-icon">💪</div>
+        <h3>Fitness Fuel</h3>
+        <p>High protein, balanced macros. The perfect snack for your gym bag, office desk, or tea-time treat.</p>
+      </div>
+      <div class="why-card reveal reveal-delay-1">
+        <div class="why-icon">🌾</div>
+        <h3>Whole Nutrition</h3>
+        <p>Every serving delivers essential vitamins, minerals, and antioxidants from real, whole ingredients.</p>
+      </div>
+      <div class="why-card reveal reveal-delay-2">
+        <div class="why-icon">🤲</div>
+        <h3>Made with Love</h3>
+        <p>Small-batch crafted with the same care your mom would put into feeding you. Because love is the secret ingredient.</p>
+      </div>
+      <div class="why-card reveal reveal-delay-3">
+        <div class="why-icon">♻️</div>
+        <h3>Conscious Crafting</h3>
+        <p>Sustainable sourcing, minimal packaging, and a commitment to leaving the world better than we found it.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Ingredients -->
+<section class="ingredients-section" id="ingredients">
+  <div class="section ingredients-grid">
+    <div>
+      <p class="section-label reveal">What Goes In</p>
+      <h2 class="section-title reveal reveal-delay-1">Only the Good Stuff</h2>
+      <p class="section-subtitle reveal reveal-delay-2">We obsess over our ingredients so you don't have to worry. Every component is carefully sourced and purposefully chosen.</p>
+      <div class="ingredient-list">
+        <div class="ingredient-item reveal">
+          <div class="ingredient-icon">🌾</div>
+          <div>
+            <h4>Rolled Oats</h4>
+            <p>Whole grain, high-fibre oats for sustained energy</p>
+          </div>
+        </div>
+        <div class="ingredient-item reveal reveal-delay-1">
+          <div class="ingredient-icon">🍯</div>
+          <div>
+            <h4>Raw Honey</h4>
+            <p>Natural sweetener with antimicrobial properties</p>
+          </div>
+        </div>
+        <div class="ingredient-item reveal reveal-delay-2">
+          <div class="ingredient-icon">🥜</div>
+          <div>
+            <h4>Premium Nuts</h4>
+            <p>Almonds, cashews & hazelnuts for protein & healthy fats</p>
+          </div>
+        </div>
+        <div class="ingredient-item reveal reveal-delay-3">
+          <div class="ingredient-icon">🫐</div>
+          <div>
+            <h4>Dried Superfruits</h4>
+            <p>Cranberries, goji berries & more for antioxidants</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="ingredients-image reveal">
+      <img src="images/ingredients.png" alt="Fresh granola ingredients" />
+    </div>
+  </div>
+</section>
+
+<!-- Testimonials -->
+<section class="testimonials-section" id="testimonials">
+  <div class="section">
+    <div class="testimonials-header">
+      <p class="section-label reveal">What People Say</p>
+      <h2 class="section-title reveal reveal-delay-1">Loved by Snackers Everywhere</h2>
+    </div>
+    <div class="testimonials-grid">
+      <div class="testimonial-card reveal">
+        <div class="testimonial-stars">★★★★★</div>
+        <p>"The best granola I've ever had — seriously. The cacao flavour is insanely good and I love that it's actually healthy. My kids fight over it every morning!"</p>
+        <div class="testimonial-author">
+          <div class="testimonial-avatar">P</div>
+          <div class="testimonial-name">
+            <strong>Priya M.</strong>
+            <span>Verified Buyer</span>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card reveal reveal-delay-1">
+        <div class="testimonial-stars">★★★★★</div>
+        <p>"I've been looking for a preservative-free granola forever. This one is crunchy, flavourful, and I can actually read every ingredient on the label. 10/10."</p>
+        <div class="testimonial-author">
+          <div class="testimonial-avatar">R</div>
+          <div class="testimonial-name">
+            <strong>Rahul S.</strong>
+            <span>Fitness Enthusiast</span>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card reveal reveal-delay-2">
+        <div class="testimonial-stars">★★★★★</div>
+        <p>"Ordered this as a gift and ended up keeping it for myself! The perfect tea-time snack. You can taste the love and care in every bite."</p>
+        <div class="testimonial-author">
+          <div class="testimonial-avatar">A</div>
+          <div class="testimonial-name">
+            <strong>Ananya K.</strong>
+            <span>Repeat Customer</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-banner" id="cta">
+  <div class="cta-inner">
+    <h2 class="reveal">Ready to Taste the Love?</h2>
+    <p class="reveal reveal-delay-1">Join thousands of happy snackers who've made My Mom's Love their go-to granola. Order today and experience the difference that real ingredients and real care make.</p>
+    <a href="#" class="btn-primary reveal reveal-delay-2">Order Now →</a>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <a href="#" class="nav-logo">
+        <img src="images/logo.jpg" alt="My Mom's Love" />
+        <span style="color:var(--cream)">My Mom's Love</span>
+      </a>
+      <p>Made with love. Our baked granola is packed with superfoods and protein. The perfect addition to your health goals.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Quick Links</h4>
+      <a href="#about">Our Story</a>
+      <a href="#products">Products</a>
+      <a href="#why">Why Us</a>
+      <a href="#testimonials">Reviews</a>
+    </div>
+    <div class="footer-col">
+      <h4>Products</h4>
+      <a href="#">Original Granola</a>
+      <a href="#">Cacao Granola</a>
+      <a href="#">Cranberry Crunch</a>
+      <a href="#">Gift Boxes</a>
+    </div>
+    <div class="footer-col">
+      <h4>Contact</h4>
+      <a href="#">hello@mymomslove.in</a>
+      <a href="#">+91 98765 43210</a>
+      <a href="https://instagram.com/mymomslove" target="_blank">@mymomslove</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2026 My Mom's Love. All rights reserved. Made with ❤️</p>
+    <div class="footer-socials">
+      <a href="https://instagram.com/mymomslove" target="_blank" aria-label="Instagram">📷</a>
+      <a href="#" aria-label="Facebook">📘</a>
+      <a href="#" aria-label="WhatsApp">💬</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+// Preloader
+window.addEventListener('load', () => {
+  setTimeout(() => document.getElementById('preloader').classList.add('hidden'), 800);
+});
+
+// Navbar scroll
+const navbar = document.getElementById('navbar');
+window.addEventListener('scroll', () => {
+  if (window.scrollY > 80) {
+    navbar.classList.add('scrolled');
+    navbar.classList.remove('at-top');
+  } else {
+    navbar.classList.remove('scrolled');
+    navbar.classList.add('at-top');
+  }
+});
+
+// Mobile menu
+const hamburger = document.getElementById('hamburger');
+const mobileNav = document.getElementById('mobileNav');
+hamburger.addEventListener('click', () => mobileNav.classList.toggle('open'));
+function closeMobile() { mobileNav.classList.remove('open'); }
+
+// Scroll reveal
+const revealEls = document.querySelectorAll('.reveal');
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); observer.unobserve(e.target); } });
+}, { threshold: 0.15, rootMargin: '0px 0px -40px 0px' });
+revealEls.forEach(el => observer.observe(el));
+
+// Smooth scroll for anchor links
+document.querySelectorAll('a[href^="#"]').forEach(a => {
+  a.addEventListener('click', e => {
+    const target = document.querySelector(a.getAttribute('href'));
+    if (target) { e.preventDefault(); target.scrollIntoView({ behavior: 'smooth', block: 'start' }); }
+  });
+});
+</script>
+
+</body>
+</html>
